@@ -1,0 +1,27 @@
+# ODOSA GAMING — deploy to Vercel
+
+This is a single static page (`index.html`), so it deploys to Vercel with zero build step.
+
+## Fastest way (no account setup beyond Vercel login)
+
+1. Install the CLI once: `npm i -g vercel`
+2. From inside this folder, run:
+   ```
+   vercel
+   ```
+3. Follow the prompts (log in / create a free account if asked, pick a project name).
+4. When it finishes you'll get a live `https://your-project.vercel.app` link.
+5. To push future edits live: `vercel --prod`
+
+## Or deploy from GitHub (no CLI)
+
+1. Create a new GitHub repo and push `index.html` to it.
+2. Go to https://vercel.com/new
+3. Import that repo — Vercel auto-detects it as a static site, no build settings needed.
+4. Click **Deploy**.
+
+## Editing later
+
+- All page content (services, prices, copy) lives in `index.html`.
+- Top-up pack prices, Prime tiers, booster packages and sensitivity setups are defined near the bottom of the file inside the `<script>` tag — edit the arrays there (`topupPacks`, `primeTiers`, `boosterPacks`, `sensitivityPacks`).
+- The WhatsApp number is set once near the top of that same script (`WA_NUMBER`).
